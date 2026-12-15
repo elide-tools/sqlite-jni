@@ -1,5 +1,6 @@
 [submodule "sqlite"]
 	path = sqlite
-	url = https://github.com/sqlite/sqlite.git
+	url = https://github.com/elide-tools/sqlite.git
 	shallow = true
 	ignore = dirty
+	branch = elide/3.54.1
